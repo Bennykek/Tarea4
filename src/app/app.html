@@ -1,0 +1,70 @@
+<header class="hero">
+
+  <div class="navbar">
+    <div class="nav-left">
+      <img src="logo.png" class="logo" />
+    </div>
+
+    <div class="nav-center" [class.active]="menuOpen">
+      <a href="#">Home</a>
+      <a href="#">About us</a>
+      <a href="#">Menu</a>
+      <a href="#">Services</a>
+      <a href="#">Contact us</a>
+
+      <div class="mobile-buttons">
+        <button class="btn login">Login</button>
+        <button class="btn register">Register</button>
+      </div>
+    </div>
+
+    <div class="nav-right">
+      <button class="btn login">Login</button>
+      <button class="btn register">Register</button>
+
+      <div class="hamburger" (click)="toggleMenu()">☰</div>
+    </div>
+  </div>
+
+  <div class="hero-content">
+
+    <h1 class="main-text">
+      Where Every sip
+      <img src="bolsa.png" class="icon" />
+      Feels like home.
+    </h1>
+
+    <div class="big-text">
+      <div class="line">
+        <span>Delicious</span>
+        <img src="sushi.png" class="food-icon" />
+      </div>
+
+      <div class="line">
+        <img src="pizza.png" class="food-icon" />
+        <span>Food</span>
+      </div>
+    </div>
+
+    <p class="description">
+      Start your day with the perfect brew—<br>
+      handcrafted coffee, cozy vibes, and<br>
+      moments worth savoring.
+    </p>
+
+    <div class="bottom-section">
+      <div class="card">
+        <h3>Today's Special</h3>
+        <p>Delicious Food</p>
+        <button>Order Now</button>
+      </div>
+
+      <img src="taco.png" class="taco-img" />
+    </div>
+
+  </div>
+
+</header>
+
+<!-- 🔥 AQUÍ INSERTAS TU FEATURED -->
+<app-featured></app-featured>

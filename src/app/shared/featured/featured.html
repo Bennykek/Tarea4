@@ -1,0 +1,76 @@
+<section class="featured">
+
+  <div class="featured-container">
+
+    <!-- ================= FEATURED ================= -->
+    <div class="featured-top">
+
+      <div class="left">
+        <h2>
+          Featured foods and<br>
+          popular dishes this weeks
+        </h2>
+      </div>
+
+      <div class="right">
+        <p>
+          From gourmet meals to comfort foods, choose exactly what you're craving.
+          Get live updates on the status of your order from kitchen to doorstep.
+          Enjoy your delicious meal delivered fresh and hot right to your doorstep.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="featured-grid">
+      <div class="card" *ngFor="let item of foods">
+        <img [src]="item.image" />
+      </div>
+    </div>
+
+<!-- PROMOS -->
+<div class="promo-section">
+
+  <p class="promo-title">PROMOTIONS AND DISCOUNTS</p>
+
+  <!-- TITULO + SANDWICH GRANDE -->
+  <div class="promo-main-title">
+    BRINGING FLAVOR TO YOUR DOORSTEP
+    <img src="sandwich.png" class="promo-img" />
+  </div>
+
+  <!-- GRID 3 COLUMNAS (IMPORTANTE) -->
+  <div class="promo-grid">
+
+    <div class="promo-box">
+      <h3>Promotions and discount</h3>
+      <p>
+        Save big with FoodleDelights exclusive promotions!
+        Discover discounts, special offers, and meal bundles tailored just for you.
+        Keep an eye on our promotions section to enjoy.
+      </p>
+    </div>
+
+    <div class="promo-box">
+      <h3>Order for delivery or pickup</h3>
+      <p>
+        Stay in the loop with real-time order tracking.
+        Receive updates on preparation, dispatch and estimated delivery time.
+        Our notifications keep you informed.
+      </p>
+    </div>
+
+    <!-- NUEVO BLOQUE -->
+    <div class="promo-box">
+      <h3>Countries where we deliver</h3>
+      <p>
+        Save time with delivery or order ahead and skip the fuss with pick ups.
+        You can schedule orders later too.
+      </p>
+
+      <button class="order-btn">Order now</button>
+    </div>
+
+  </div>
+
+</div>
